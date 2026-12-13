@@ -1,0 +1,22 @@
+{
+  "name": "acadly",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace @acadly/frontend",
+    "dev:backend": "npm run dev --workspace @acadly/backend",
+    "build:frontend": "npm run build --workspace @acadly/frontend",
+    "test:backend": "npm run test --workspace @acadly/backend",
+    "db:create": "npm run db:create --workspace @acadly/backend",
+    "db:migrate": "npm run db:migrate --workspace @acadly/backend",
+    "db:secure-role": "npm run db:secure-role --workspace @acadly/backend",
+    "test:db": "npm run test:db --workspace @acadly/backend"
+  }
+}
